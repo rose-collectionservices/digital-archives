@@ -18,6 +18,9 @@ The lab is where most accessioning and processing of born-digital material takes
    - Each person working in the lab should be temporarily assigned a numbered working drive. Do not switch or share drives without talking to the Head of Digital Archives.
    - Try to keep everything from a given collection on the same working driving. If you're running out of space, tell the Head of Digital Archives.
    - Complete Tier 1 processing for an entire collection before either proceeding to Tier 2/3 or starting on a new collection.
+6. Track collections in process with whiteboard marker on the lab window.
+   - Write the collection name next to the working drive you're using. Erase the name when you're completely finished with the project.
+   - If it's been more than 2 weeks since the working drive was last cloned (and the drive has been used during that time), tell the Head of Digital Archives.
 
 ## Equipment
 The lab contains the following computers:
