@@ -13,7 +13,7 @@ The lab is where most accessioning and processing of born-digital material takes
    - If you don't know how to disconnect something or where a piece of equipment goes, tell a digital archivist. 
 3. Don’t move, close, or change anything left by the previous person without checking with them first.
    - Please check carefully before unplugging, rebooting, etc. There could be an active process or an activity log that isn't obvious. 
-4. If something odd or unexpected happens, stop and tell and digital archivist. 
+4. If something odd or unexpected happens, stop and tell a digital archivist. 
    - This includes strange software behavior, equipment malfunctions, new sounds from disks or drives. 
 5. Use your own working drive instead of sharing and work on one collection at a time.
    - Each person working in the lab should be temporarily assigned a numbered working drive. Do not switch or share drives without talking to the Head of Digital Archives.
