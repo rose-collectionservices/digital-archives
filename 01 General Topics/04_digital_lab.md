@@ -2,8 +2,6 @@
 
 The lab is where most accessioning and processing of born-digital material takes place. It is managed by the Head of Digital Archives and available for other Collection Services staff to use after orientation and training. 
 
-
-  
 ## Lab Rules
 1. Reserve your workstation.
    - There are two primary workstations in the lab, and both are bookable in Outlook as _Rose Digital Archives Lab A (the left PC) and _Rose Digital Archives Lab B (the right PC).
