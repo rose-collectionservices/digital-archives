@@ -15,10 +15,10 @@ The lab is where most accessioning and processing of born-digital material takes
    - Please check carefully before unplugging, rebooting, etc. There could be an active process or an activity log that isn't obvious. 
 4. If something odd or unexpected happens, stop and tell a digital archivist. 
    - This includes strange software behavior, equipment malfunctions, new sounds from disks or drives. 
-5. Use your own working drive instead of sharing and work on one collection at a time.
-   - Each person working in the lab should be temporarily assigned a numbered working drive. Do not switch or share drives without talking to the Head of Digital Archives.
-   - Try to keep everything from a given collection on the same working driving. If you're running out of space, tell the Head of Digital Archives.
+5. Work on one collection at a time and use your own working drive instead of sharing.
    - Complete Tier 1 processing for an entire collection before either proceeding to Tier 2/3 or starting on a new collection.
+   - Each person working in the lab should be temporarily assigned a numbered working drive. Do not switch or share drives without talking to the Head of Digital Archives.
+   - Try to keep everything from a given collection on the same working drive. If you're running out of space, tell the Head of Digital Archives.
 6. Track collections in process with whiteboard marker on the lab window.
    - Write the collection name next to the working drive you're using. Erase the name when you're completely finished with the project.
    - If it's been more than 2 weeks since the working drive was last cloned (and the drive has been used during that time), tell the Head of Digital Archives.
