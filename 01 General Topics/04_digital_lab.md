@@ -7,6 +7,7 @@ The lab is where most accessioning and processing of born-digital material takes
    - There are two primary workstations in the lab, and both are bookable in Outlook as _Rose Digital Archives Lab A (the left PC) and _Rose Digital Archives Lab B (the right PC).
    - You can add the calendars to your own Outlook calendar view to see available times and reserve your own time blocks by creating an Outlook event and adding one of the workstations to the location field. 
    - While you may use a unoccupied, inactive workstation without a reservation, but booking is recommended to ensure the space will be available and not running other processes when you need to work.
+   - If you expect to need help or plan to try something new, add the Head of Digital Archives to your Outlook event.
 2. Put away all equipment and collection material at the end of the day. If you need to leave something running overnight, leave a sticky note on the computer.
    - What to include on a note: the collection, the process or software tool you left running, when you'll be back to check on it, and your name or initials.
    - If you don't know how to disconnect something or where a piece of equipment goes, tell a digital archivist. 
